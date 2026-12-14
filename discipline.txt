@@ -1,0 +1,12 @@
+1,Analiza Matematica,Berinde Vasile
+2,Algebra Liniara,Modoi George
+3,Fundamentele Programarii,Czibula Gabriela
+4,Arhitectura Sistemelor de Calcul,Vancea Alexandru
+5,Logica Computationala,Pop Andreea
+6,Structuri de Date si Algoritmi,Mircea Gabriel
+7,Programare Orientata Obiect,Istvan Czibula
+8,Sisteme de Operare,Boian Rares
+9,Baze de Date,Sotropa Diana
+10,Retele de Calculatoare,Bufnea Darius
+11,Ingineria Sistemelor Soft,Vescan Andreea
+12,Inteligenta Artificiala,Serban Camelia
